@@ -1,0 +1,140 @@
+{
+  "Title": "Do Medical, Surgical, and Physical Therapy Treatments Work for Plantar Fasciitis?",
+  "Url": "https://nutritionfacts.org/video/do-medical-surgical-and-physical-therapy-treatments-work-for-plantar-fasciitis/",
+  "YouTubeVideo": {
+    "Url": "https://www.youtube.com/embed/uEmT7eckH6k"
+  },
+  "UpdatedAt": "2026-11-02T12:50:31+00:00",
+  "Author": "Michael Greger M.D. FACLM",
+  "Volume": null,
+  "License": {
+    "Name": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+    "Url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "Description": "Certain common treatments for heel pain can do more harm than good.",
+  "Transcript": "Below is an approximation of this video’s audio content. To see any graphs, charts, graphics, images, and quotes to which Dr. Greger may be referring, watch the above video.\nA systematic review of the comparative effectiveness of treatment options for plantar heel pain that involved thousands of patients concluded: “Available evidence does not suggest that any of the commonly used treatments for the management of plantar heel pain are better than any other.”\nIt’s hard for any treatment to beat out control groups, since placebos can result in a clinically significant two-point drop in pain (on a zero to 10 pain scale) that increases to about a three-point drop at 12 months. Increasing improvement over time is uncharacteristic of the placebo effect, so the pain relief may be more likely due to factors like regression to the mean, or the power of the tincture of time, on a self-limiting condition.\nSurgery is considered only as a last resort. Does surgery beat out nonsurgical options? The evidence is mixed, but there have not yet been any sham surgery trials to see if any surgical procedures beat out placebo.\nSteroid injections are commonly used to treat plantar fasciitis, and they have been studied in placebo-controlled trials, and steroid injections were found to offer little or no pain relief—even in the short-term—and can cause rare but crippling complications. These include nerve injuries, bone infections, and, months later, plantar fat pad atrophy. \nAnd maybe not so rare after all. Steroid injections may cause plantar fascial rupture in as many as one in 10 individuals approximately 10 weeks after injection. Why then do doctors continue to administer them? Health professionals often see with their own eyes that their injected patients experience relief, without understanding that they would have likely experienced about the same relief without undergoing any treatment at all. They trust their experience over the evidence.\nIf doctors want to inject something into a patient to feel useful, why not inject a placebo instead of a steroid? At least a placebo won’t rupture anyone’s foot. Ironically, it’s not considered ethical to inject a placebo, but it’s apparently okay to inject something that can do more harm than good? One compromise is injecting the patient’s own blood or blood concentrates back into their foot, which, according to the best evidence, works no better than placebo, but can be administered under the guise of treatment. ,\nThere are two injections for plantar fasciitis that may actually beat out placebo: sugar and Botox. Prolotherapy is the injection of an irritating substance (like a concentrated sugar solution) to purposefully cause tissue damage in the hopes of revving up the body’s own healing process. Such injections appear to beat out saline placebo injections for plantar fasciitis for both pain relief and improvement of function. Likewise, the reduction in muscle strength from injecting Botox can decrease tendon tension and relieve plantar fasciitis pain compared to placebo at one-month follow-up, but makes no significant difference at months three, six, or twelve.\nWhat if you just stick needles into the body without injecting anything? Both dry needling and acupuncture appear to be effective compared to no-needle controls, but there has only been one placebo-controlled trial performed for each technique. Compared to sham dry needling and sham acupuncture, no clinically significant benefit was found.\nWhat about manual physical therapy, such as joint and soft tissue mobilization or manipulation? Only one of six studies found that manual physical therapy resulted in a clinically significant decrease in pain. What about some of the commonly used PT devices, like therapeutic ultrasound? It looks like there’s only been two placebo-controlled studies thus far of therapeutic ultrasound for plantar fasciitis.  And compared to sham ultrasound, no significant improvement was found in any of the measured outcomes.\nWhat about higher energy sound waves —that is, extracorporeal shock wave therapy? Shock wave therapy has been used to disintegrate kidney and bile stones for fifty years, using high energy pulses of sound waves. It’s considered one of the most promising treatments for plantar fasciitis, though the mechanism by which it could offer therapeutic benefit is unclear. The problem is, it’s difficult to come up with a convincing fake to compare it against. Even in a trial that used a nerve block to numb the foot, the real shock wave therapy caused pain in the vast majority of study participants,  so it’s no surprise that most people in the active treatment group accurately guessed which group they had been randomized to. Though the trial reported positive results, it’s hard to know what role the placebo effect played.\nPerhaps the most convincing placebo-controlled trial involved not only the use of local anesthesia, but also a specially designed air-filled cushion to reflect the shock waves. With a truly indistinguishable placebo,  no benefit to real shock wave therapy was found. The researchers concluded: “Extracorporeal shock wave therapy is ineffective in the treatment of chronic plantar fasciitis.”\nIn some trials, even when patients could tell which group they were in, shock wave therapy still flopped. A systematic review and meta-analysis of all such studies found the pain relief with shock wave therapy failed to achieve clinical significance. What’s more, the higher quality trials didn’t even detect a statistically significant effect. And remember, this was supposedly the most effective active treatment! At least shock wave therapy is considered safe,  with reports mostly of pain during treatment and transient skin redness.\nWhat about using light waves instead? A meta-analysis of red to infrared lasers and laser diodes for plantar fasciitis found no significant benefit for pain overall. Is there anything that works? Yes, self-care measures like stretching, which I’ll cover next.\nPlease consider volunteering to help out on the site.",
+  "Sources": [
+    {
+      "Title": "Acevedo JI, Beskin JL. Complications of Plantar Fascia Rupture Associated with Corticosteroid Injection. Foot Ankle Int. 1998;19(2):91-97.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/9498581/"
+    },
+    {
+      "Title": "Wheeler P, Boyd K, Shipton M. Surgery for Patients With Recalcitrant Plantar Fasciitis. Orthop J Sports Med. 2014;2(3):2325967114527901.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/26535314/"
+    },
+    {
+      "Title": "Ortiz-Romero M, Gijón-Noguerón G, Rodríguez de Vera-Gómez P, Rodríguez de Vera-Gómez D, Escribano-Rodríguez N, Gordillo-Fernández LM. Effect of Local Laser Therapy on Plantar Fasciitis: A Meta-Analysis. J Clin Med. 2026;15(3):1307.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/41682989/"
+    },
+    {
+      "Title": "Peña-Martínez VM, Acosta-Olivo C, Tamez-Mata Y, et al. Normal saline injection produces a therapeutic effect in patients with plantar fasciitis: A systematic review and meta-analysis of randomized controlled trials. Foot Ankle Surg. 2022;28(8):1129-1138.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/35637108/"
+    },
+    {
+      "Title": "Viglione V, Boffa A, Previtali D, Vannini F, Faldini C, Filardo G. The placebo effect in the conservative treatment of plantar fasciitis: a systematic review and meta-analysis. EFORT Open Rev. 2023;8(10):719-730.",
+      "Url": "https://doi.org/10.1530/eor-23-0082"
+    },
+    {
+      "Title": "Hasegawa M, Urits I, Orhurhu V, et al. Current Concepts of Minimally Invasive Treatment Options for Plantar Fasciitis: a Comprehensive Review. Curr Pain Headache Rep. 2020;24(9):55.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/32785856/"
+    },
+    {
+      "Title": "Babatunde OO, Legha A, Littlewood C, et al. Comparative effectiveness of treatment options for plantar heel pain: a systematic review with network meta-analysis. Br J Sports Med. 2019;53(3):182-194.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/29954828/"
+    },
+    {
+      "Title": "Li H, Lv H, Lin T. Comparison of efficacy of eight treatments for plantar fasciitis: A network meta‐analysis. J Cell Physiol. 2018;234(1):860-870.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/30078188/"
+    },
+    {
+      "Title": "Rhim HC, Kwon J, Park J, Borg-Stein J, Tenforde AS. A Systematic Review of Systematic Reviews on the Epidemiology, Evaluation, and Treatment of Plantar Fasciitis. Life (Basel). 2021;11(12):1287.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/34947818/"
+    },
+    {
+      "Title": "Fong HPY, Zhu MT, Rabago DP, Reeves KD, Chung VCH, Sit RWS. Effectiveness of Hypertonic Dextrose Injection (Prolotherapy) in Plantar Fasciopathy: A Systematic Review and Meta-analysis of Randomized Controlled Trials. Arch Phys Med Rehabil. 2023;104(11):1941-1953.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/37098357/"
+    },
+    {
+      "Title": "MacRae CS, Roche AJ, Sinnett TJ, O’Connell NE. What is the evidence for efficacy, effectiveness and safety of surgical interventions for plantar fasciopathy? A systematic review. PLoS One. 2022;17(5):e0268512.",
+      "Url": "https://doi.org/10.1371/journal.pone.0268512"
+    },
+    {
+      "Title": "Tatli YZ, Kapasi S. The real risks of steroid injection for plantar fasciitis, with a review of conservative therapies. Curr Rev Musculoskelet Med. 2009;2(1):3-9.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/19468912/"
+    },
+    {
+      "Title": "Whittaker GA, Munteanu SE, Menz HB, Bonanno DR, Gerrard JM, Landorf KB. Corticosteroid injection for plantar heel pain: a systematic review and meta-analysis. BMC Musculoskelet Disord. 2019;20(1):378.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/31421688/"
+    },
+    {
+      "Title": "Yu T, Xia J, Li B, Zhou H, Yang Y, Yu G. Outcomes of platelet-rich plasma for plantar fasciopathy: a best-evidence synthesis. J Orthop Surg Res. 2020;15(1):1.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/32958046/"
+    },
+    {
+      "Title": "Li Q, Zhang J, Sun J, Gao C, Zhao J. Therapeutic efficacy and safety of botulinum toxin A injection in plantar fasciitis: A systematic review and meta-analysis. PLoS One. 2024;19(12):e0312908.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/39689135/"
+    },
+    {
+      "Title": "Cotchett MP, Munteanu SE, Landorf KB. Effectiveness of Trigger Point Dry Needling for Plantar Heel Pain: A Randomized Controlled Trial. Phys Ther. 2014;94(8):1083-1094.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/24700136/"
+    },
+    {
+      "Title": "Yang A, Lin R, Xia M, Su H, He Y. The effectiveness of dry needling for plantar fasciitis: a systematic review and meta-analysis. Front Neurol. 2024;15(XX):1520585.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/39744103/"
+    },
+    {
+      "Title": "Roerdink RL, Dietvorst M, van der Zwaard B, van der Worp H, Zwerver J. Complications of extracorporeal shockwave therapy in plantar fasciitis: Systematic review. Int J Surg. 2017;46:133-145.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/28890412/"
+    },
+    {
+      "Title": "Haake M, Buch M, Schoellner C, et al. Extracorporeal shock wave therapy for plantar fasciitis: randomised controlled multicentre trial. BMJ. 2003;327(7406):75.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/12855524/"
+    },
+    {
+      "Title": "Thomson CE, Crawford F, Murray GD. The effectiveness of extra corporeal shock wave therapy for plantar heel pain: a systematic review and meta-analysis. BMC Musculoskelet Disord. 2005;6:19.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/15847689/"
+    },
+    {
+      "Title": "Heide M, Røe C, Mørk M, et al. Is radial extracorporeal shock wave therapy (rESWT), sham-rESWT or a standardised exercise programme in combination with advice plus customised foot orthoses more effective than advice plus customised foot orthoses alone in the treatment of plantar fasciopathy? A double-blind, randomised, sham-controlled trial. Br J Sports Med. 2024;58(16):910-918.",
+      "Url": "https://doi.org/10.1136/bjsports-2024-108139"
+    },
+    {
+      "Title": "Aiswarya P, Dev K, Yadav MK, Sunilkumar N, Joshi M, Patni A. Comparative Effectiveness of Ultrasound-Guided Corticosteroid Injection and Radial Extracorporeal Shock Wave Therapy for Plantar Fasciitis: A Double-Blind Randomized Controlled Trial. Indian J Orthop. 2025;59(8):1227-1240.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/40852560/"
+    },
+    {
+      "Title": "Kudo P, Dainty K, Clarfield M, Coughlin L, Lavoie P, Lebrun C. Randomized, placebo‐controlled, double‐blind clinical trial evaluating the treatment of plantar fasciitis with an extracoporeal shockwave therapy (ESWT) device: A North American confirmatory study. J Orthop Res. 2005;24(2):115-123.",
+      "Url": "https://doi.org/10.1002/jor.20008"
+    },
+    {
+      "Title": "Katzap Y, Haidukov M, Berland OM, Itzhak RB, Kalichman L. Additive Effect of Therapeutic Ultrasound in the Treatment of Plantar Fasciitis: A Randomized Controlled Trial. J Orthop Sports Phys Ther. 2018;48(11):847-855.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/29996734/"
+    },
+    {
+      "Title": "Fraser JJ, Corbett R, Donner C, Hertel J. Does manual therapy improve pain and function in patients with plantar fasciitis? A systematic review. J Man Manip Ther. 2017;26(2):55-65.",
+      "Url": "https://doi.org/10.1080/10669817.2017.1322736"
+    },
+    {
+      "Title": "Zhang SP, Yip TP, Li QS. Acupuncture Treatment for Plantar Fasciitis: A Randomized Controlled Trial with Six Months Follow‐Up. Evid Based Complement Alternat Med. 2011;2011:154108.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/19933769/"
+    },
+    {
+      "Title": "Thiagarajah A. How effective is acupuncture for reducing pain due to plantar fasciitis? Singapore Med J. 2017;58(2):92-97.",
+      "Url": "https://doi.org/10.11622/smedj.2016143"
+    }
+  ],
+  "Acknowledgements": "Motion graphics by Avo Media",
+  "Topics": [
+    {
+      "Title": "How Not to Hurt",
+      "Url": "https://nutritionfacts.org/topics/how-not-to-hurt/"
+    },
+    {
+      "Title": "pain",
+      "Url": "https://nutritionfacts.org/topics/pain/"
+    }
+  ],
+  "DoctorsNote": {
+    "Html": "<p><span style=\"font-weight: 400\">So, physical therapy doesn’t work, therapeutic ultrasound doesn’t work, shockwave therapy doesn’t work, acupuncture doesn’t work, dry needling doesn’t work, and red light therapy doesn’t work either. Prolotherapy injections might help, as well as Botox, to weaken the calf muscle, but wouldn’t it be better to reduce calf muscle tension just by stretching? Let’s find out in the final plantar fasciitis video: </span><a href=\"https://nutritionfacts.org/video/stretches-and-other-self-care-treatments-for-plantar-fasciitis/\"><span style=\"font-weight: 400\">Stretches and Other Self-Care Treatments for Plantar Fasciitis</span></a><span style=\"font-weight: 400\">.</span></p>\n<p><span style=\"font-weight: 400\">If you missed the previous video, see </span><a href=\"https://nutritionfacts.org/video/how-to-prevent-plantar-fasciitis/\"><span style=\"font-weight: 400\">How to Prevent Plantar Fasciitis</span></a><span style=\"font-weight: 400\">. </span></p>\n<p><span style=\"font-weight: 400\">Check out my forthcoming book </span><a href=\"https://nutritionfacts.org/book/how-not-to-hurt/\"><i><span style=\"font-weight: 400\">How Not to Hurt</span></i></a><span style=\"font-weight: 400\">, available now for preorders. (All proceeds received from the book are donated directly to charity.)</span></p>"
+  }
+}
