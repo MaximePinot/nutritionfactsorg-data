@@ -1,0 +1,92 @@
+{
+  "Title": "Green Light Therapy for Migraine Headaches",
+  "Url": "https://nutritionfacts.org/video/green-light-therapy-for-migraine-headaches/",
+  "YouTubeVideo": {
+    "Url": "https://www.youtube.com/embed/QpIm94BAvQ8"
+  },
+  "UpdatedAt": "2026-12-09T12:50:52+00:00",
+  "Author": "Michael Greger M.D. FACLM",
+  "Volume": null,
+  "License": {
+    "Name": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+    "Url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "Description": "Daily exposure to cheap, green LED lights cut the number of days with headaches a month from eight down to just two days in people with episodic migraines.",
+  "Transcript": "Below is an approximation of this video’s audio content. To see any graphs, charts, graphics, images, and quotes to which Dr. Greger may be referring, watch the above video.\nAlthough light sensitivity is one of the defining features of migraine headaches, light therapy may provide substantial symptom relief. In 2016, in the first study to compare the impact of different colors on headache intensity, Harvard researchers discovered that, during a migraine attack, bright light of every color except green intensified the headache in about 75 percent of patients. Bright green light only seemed about half as bad, and—here’s the kicker— under dim green light, the migraine pain got better for most of the patients. On a pain scale of 0 to 10, bright white, blue, amber, or red light increased the pain during an attack by an average of about 1.5 points; under dim green light, pain decreased by an average of 1.5 points. Might we be able to treat migraines with green light?\nLight therapy may sound like kooky woo, but a Nobel Prize was actually awarded in 1903 for the invention of light therapy to treat skin tuberculosis. That involved actively killing bacteria with UV light, though. How might normal visible light have healing properties? Exposure to green light has been shown to reduce pain in animals––relief that can then last for days. This is thought to be because of an increase in endorphins, the opioids our body makes naturally, since an opioid-blocking drug blocks green light’s painkilling effects. Unlike opiates like morphine, in which tolerance can develop within three days, green light appears to continue to work without a diminishment of effect over time. \nThere are two main ways light can affect us: through our eyes and through our skin. The circadian benefits of sunlight at dawn are mediated through our eyes, and vitamin D production from sunlight exposure happens through our skin. The wavelengths of red light are large enough to pass through our skin, but green light’s wavelengths are too small to appreciably penetrate. So, is green light’s painkilling effect mediated through the eyes? Apparently so, as fitting rats with opaque contact lenses eliminates the pain-relieving effects of green light. What about green light’s effects on people?\nFifteen minutes before having an IV placed in their arm, patients were randomized to wear glasses with clear or green lenses. The patients wearing green glasses reported less stress and pain during the procedure. The researchers described it as a “simple, safe, and effective…way of reducing anxiety and pain.” Might the green glasses work more as a distraction, though, rather than have anything to do with light? You can achieve similar reductions in pain and distress during simple procedures by distracting patients with music or television. \nOne might imagine some evolutionary psychology-type reason for why a green environment might have a calming effect…. Indeed, randomized controlled trials of forest bathing suggest both physical and psychological benefits of surrounding ourselves with trees. But does green light actually work for migraines?\nAn uncontrolled study of green light therapy for acute migraines found that about 60 percent of people claimed the light improved their headaches at least 50 percent of the time, but the trial was performed using an expensive lamp and run by some researchers who were either employed by the lamp company or owned stock options in it. What caught my attention was a more rigorous trial for migraine prevention that instead used inexpensive strips of green LEDs.\nMigraine patients spent ten weeks exposing themselves to light from white LEDs for one to two hours a day. Then, after a two-week break, they spent another ten weeks with one to two hours of daily exposure to green LEDs. Neither the patients with episodic nor chronic migraines experienced a significant change during the white LED weeks, but, during the green LED weeks, the number of days they suffered from headaches dropped from eight a month to only two in the episodic migraine group, and 22 down to nine in the chronic migraine group. That’s an extraordinary result from such a cheap, safe, and simple intervention.\nIf you want to give it a try, the study used a two-meter standard strip of green LEDs, which is about six and a half feet. They taped over two out of every three LEDs and instructed patients to place the strip within one to two meters of their eyes in an otherwise dark room for one hour a day while they listened to music, read books, exercised, or did similar activities. They were encouraged not to stare directly at the strips and to blink normally. \nAt the end of the study, all the participants were offered the option to keep the lights if they wished. All patients but one did. Her number of monthly headaches had evidently fallen to zero.\nPlease consider volunteering to help out on the site.",
+  "Sources": [
+    {
+      "Title": "Hou TW, Yang CC, Lai TH, Wu YH, Yang CP. Light Therapy in Chronic Migraine. Curr Pain Headache Rep. 2024;28(7):621-626.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/38865075/"
+    },
+    {
+      "Title": "Noseda R, Bernstein CA, Nir RR, et al. Migraine photophobia originating in cone-driven retinal pathways. Brain. 2016;139(Pt 7):1971-1986.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/27190022/"
+    },
+    {
+      "Title": "The Nobel Prize. Niels Ryberg Finsen – Facts. Accessed March 21, 2026.",
+      "Url": "https://www.nobelprize.org/prizes/medicine/1903/finsen/facts"
+    },
+    {
+      "Title": "Ibrahim MM, Patwardhan A, Gilbraith KB, et al. Long-lasting antinociceptive effects of green light in acute and chronic pain in rats. Pain. 2017;158(2):347-360.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/28092651/"
+    },
+    {
+      "Title": "Martin LF, Cheng K, Washington SM, et al. Green Light Exposure Elicits Anti-inflammation, Endogenous Opioid Release and Dampens Synaptic Potentiation to Relieve Post-surgical Pain. J Pain. 2023;24(3):509-529.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/36283655/"
+    },
+    {
+      "Title": "Cheng K, Martin LF, Slepian MJ, Patwardhan AM, Ibrahim MM. Mechanisms and Pathways of Pain Photobiomodulation: A Narrative Review. J Pain. 2021;22(7):763-777.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/33636371/"
+    },
+    {
+      "Title": "Tang YL, Liu AL, Lv SS, et al. Green light analgesia in mice is mediated by visual activation of enkephalinergic neurons in the ventrolateral geniculate nucleus. Sci Transl Med. 2022;14(674):eabq6474.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/36475906/"
+    },
+    {
+      "Title": "Takemura Y, Kido K, Kawana H, Yamamoto T, Sanuki T, Mukai Y. Effects of Green Color Exposure on Stress, Anxiety, and Pain during Peripheral Intravenous Cannulation in Dental Patients Requiring Sedation. Int J Environ Res Public Health. 2021;18(11):5939.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/34205936/"
+    },
+    {
+      "Title": "Koller D, Goldman RD. Distraction techniques for children undergoing procedures: a critical review of pediatric research. J Pediatr Nurs. 2012;27(6):652-681.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/21925588/"
+    },
+    {
+      "Title": "Wiercioch-Kuzianik K, Bąbel P. Color Hurts. The Effect of Color on Pain Perception. Pain Med. 2019;20(10):1955-1962.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/30649442/"
+    },
+    {
+      "Title": "Wen Y, Yan Q, Pan Y, Gu X, Liu Y. Medical empirical research on forest bathing (Shinrin-yoku): a systematic review. Environ Health Prev Med. 2019;24(1):70.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/31787069/"
+    },
+    {
+      "Title": "Lipton RB, Melo-Carrillo A, Severs M, et al. Narrow band green light effects on headache, photophobia, sleep, and anxiety among migraine patients: an open-label study conducted online using daily headache diary. Front Neurol. 2023;14:1282236.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/37859647/"
+    },
+    {
+      "Title": "Martin LF, Patwardhan AM, Jain SV, et al. Evaluation of green light exposure on headache frequency and quality of life in migraine patients: A preliminary one-way cross-over clinical trial. Cephalalgia. 2021;41(2):135-147.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/32903062/"
+    }
+  ],
+  "Acknowledgements": "Motion graphics by Avo Media",
+  "Topics": [
+    {
+      "Title": "headaches",
+      "Url": "https://nutritionfacts.org/topics/headaches/"
+    },
+    {
+      "Title": "How Not to Hurt",
+      "Url": "https://nutritionfacts.org/topics/how-not-to-hurt/"
+    },
+    {
+      "Title": "migraine headaches",
+      "Url": "https://nutritionfacts.org/topics/migraine-headaches/"
+    },
+    {
+      "Title": "pain",
+      "Url": "https://nutritionfacts.org/topics/pain/"
+    }
+  ],
+  "DoctorsNote": {
+    "Html": "<p><span style=\"font-weight: 400\">This is the third video in an extended series on migraines. If you missed the first two, see </span><a href=\"https://nutritionfacts.org/video/home-remedies-for-migraines-including-dr-gregers-cap-cream/\"><span style=\"font-weight: 400\">Home Remedies for Migraines (Including Dr. Greger’s CAP Cream)</span></a><span style=\"font-weight: 400\"> and </span><a href=\"https://nutritionfacts.org/video/the-best-foods-for-migraine-treatment-cinnamon-flaxseeds-and-ginger/\"><span style=\"font-weight: 400\">The Best Foods for Migraine Treatment: Cinnamon, Flaxseeds, and Ginger</span></a><span style=\"font-weight: 400\">.</span></p>\n<p><span style=\"font-weight: 400\">For even more on migraines and headaches, see:</span></p>\n<ul>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/lavender-for-migraine-headaches/\"><span style=\"font-weight: 400\">Lavender for Migraine Headaches</span></a></li>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/ginger-for-migraines/\"><span style=\"font-weight: 400\">Ginger for Migraines</span></a></li>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/foods-that-help-headache-and-migraine-relief/\"><span style=\"font-weight: 400\">Foods That Help Headache and Migraine Relief</span></a></li>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/hot-sauce-in-the-nose-for-cluster-headaches/\"><span style=\"font-weight: 400\">Hot Sauce in the Nose for Cluster Headaches?</span></a></li>\n</ul>\n<p><span style=\"font-weight: 400\">Check out my forthcoming book, </span><a href=\"https://nutritionfacts.org/book/how-not-to-hurt/\"><i><span style=\"font-weight: 400\">How Not to Hurt</span></i></a><span style=\"font-weight: 400\">, available now for preorders. (All proceeds received from the book are donated directly to charity.)</span></p>"
+  }
+}
