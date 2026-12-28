@@ -1,0 +1,88 @@
+{
+  "Title": "Red Flags or False Flags for Serious, Underlying Causes of Back Pain",
+  "Url": "https://nutritionfacts.org/video/red-flags-or-false-flags-for-serious-underlying-causes-of-back-pain/",
+  "YouTubeVideo": {
+    "Url": "https://www.youtube.com/embed/Y0aWtOaIvFA"
+  },
+  "UpdatedAt": "2026-12-28T12:50:27+00:00",
+  "Author": "Michael Greger M.D. FACLM",
+  "Volume": null,
+  "License": {
+    "Name": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+    "Url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "Description": "As many as 80% of people with acute low back pain have at least one “red flag,” yet fewer than 1% had a serious condition.",
+  "Transcript": "Below is an approximation of this video’s audio content. To see any graphs, charts, graphics, images, and quotes to which Dr. Greger may be referring, watch the above video.\nClinical practice guidelines universally recommend against routine imaging for patients with non-specific low back pain; however, most do offer exceptions for patients with so-called red flags. A personal history of cancer (other than nonmelanoma skin cancer) or unintentional weight loss may be signs of a tumor, for example. Significant trauma or even just older age may be enough to have rule out a fracture. A fever, IV drug use, pain at night or at rest, bone tenderness, or the use of immune-suppressing drugs like corticosteroids may presage an infection. And, finally, bladder or bowel incontinence, or saddle anesthesia, a loss of sensation in the area touching a saddle—numbness in the perineum (also known as the taint), inner thighs, and butt—can be a sign of a neurological emergency called cauda equina syndrome. In the lower back, the spinal cord branches out into a fan of nerves resembling a horse’s tail (cauda equina in Latin), and that can become compressed suddenly by disc herniation, for example, and result in permanent disability unless detected by MRI and surgically corrected as soon as possible. \nSerious red-flag conditions are rare. In primary care, one in 25 cases of low back pain may be a spinal fracture, approximately 1 in 150 may be a tumor, and infections are present in only 1 in 10,000, or even 1 in 100,000 or 250,000 cases. That’s good, because some spinal infections carry mortality rates as high as 11 percent. Cauda equina syndrome is similarly rare but serious, accounting for one to three cases in every 10,000 cases of back pain. \nBecause the incidence of these red-flag diseases is so rare, yet the presence of red-flag signs and symptoms is so common, there is little evidence supporting their reliability. For instance, in one study of more than a thousand consecutive cases of acute low back pain, 80 percent had at least one red flag (on average, they had two), yet less than 1 percent of them had an actual serious disorder. On the flipside, 64 percent of those who had cancer in their spine reported no red flags at all. \nIn a study entitled Red Flags for Low Back Pain Are Not Always Really Red, an analysis of nearly 10,000 low back pain patients found that more than 90 percent had at least one red flag, which should provide some solace. For example, most reported pain that awakens them from sleep, which is supposedly a red flag for cancer or infection, but in about 99 percent of night pain cases, patients had neither cancer nor infection. So how is it even useful to ask that question? \nBack pain with unexplained weight loss? Still a 97 percent chance you don’t have spine cancer. Back pain with fever or chills? Still a 98 percent chance you don’t have a spine infection. Even back pain with both the classic symptoms of cauda equina syndrome—the recent loss of both bladder and bowel control— only bumps up the risk you have it from 0.4 percent to 1.2 percent.\nThe two most predictive combinations of back pain red flags were trauma and age over seventy for fracture (though, even then, only about one in five had a fracture), and a combination of unexplained weight loss and history of cancer for a tumor, a fever or chills and a recent history of infection for a spinal infection. However, in both those cases, the probability of spinal cancer or infection was still only about 14 percent.\nWhen ChatGPT was put to the test for diagnosing back pain, it did remarkably well. Given fifteen clinical scenarios mimicking common spinal conditions, Even way back at GPT-4 years ago, made a correct diagnosis in 100 percent of the cases, compared to just 83 percent accuracy among emergency room physicians. Not only did AI make the right diagnosis, but it went on to make reasonable clinical management recommendations. Don’t self-diagnose, though, with or without AI’s help. Seeing a medical professional is still important so they can do a neurological exam to help rule out certain serious situations. \nYou’d expect some sort of standardized diagnostic path based on the same patient presentation, but a survey of more than a thousand doctors found that testing results in specialty-specific skewing. In other words, “Who You See Is What You Get.” For the same hypothetical patient, neurosurgeons were twice as likely to order imaging, rheumatologists were about twice as likely to request blood tests, and physiatrists (rehabilitation doctors) were three times as likely to order electromyograms, using needle electrodes to measure nerve and muscle function. Regardless, a specific source for low back pain is only identified in about five to 10 percent of cases, one of the reasons back pain patients are so often dissatisfied with the medical profession. \nDisappointment with doctors has been reported in all levels of care for back pain. Common complaints are that doctors had a dismissive, cursory approach, lacked empathy, and were too focused on dishing out drugs. Before we get to how doctors should treat back pain, how might we prevent it in the first place? I’ll cover that, next.\nPlease consider volunteering to help out on the site.",
+  "Sources": [
+    {
+      "Title": "Knezevic NN, Candido KD, Vlaeyen JWS, Van Zundert J, Cohen SP. Low back pain. Lancet. 2021;398(10294):78-92.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/34115979/"
+    },
+    {
+      "Title": "Farley T, Stokke J, Goyal K, DeMicco R. Chronic Low Back Pain: History, Symptoms, Pain Mechanisms, and Treatment. Life (Basel). 2024;14(7):812.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/39063567/"
+    },
+    {
+      "Title": "Kabeer AS, Osmani HT, Patel J, Robinson P, Ahmed N. The adult with low back pain: causes, diagnosis, imaging features and management. Br J Hosp Med (Lond). 2023;84(10):1-9.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/37906065/"
+    },
+    {
+      "Title": "Krismer M, van Tulder M. Low back pain (non-specific). Best Pract Res Clin Rheumatol. 2007;21(1):77-91.",
+      "Url": "https://www.sciencedirect.com/science/article/abs/pii/S1521694206001082"
+    },
+    {
+      "Title": "Hartvigsen J, Hancock MJ, Kongsted A, et al. What low back pain is and why we need to pay attention. Lancet. 2018;391(10137):2356-2367.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/29573870/"
+    },
+    {
+      "Title": "Maselli F, Palladino M, Barbari V, Storari L, Rossettini G, Testa M. The diagnostic value of Red Flags in thoracolumbar pain: a systematic review. Disabil Rehabil. 2020;44(8):1190-1206.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/32813559/"
+    },
+    {
+      "Title": "Henschke N, Maher CG, Refshauge KM, et al. Prevalence of and screening for serious spinal pathology in patients presenting to primary care settings with acute low back pain. Arthritis Rheum. 2009;60(10):3072-3080.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/19790051/"
+    },
+    {
+      "Title": "Premkumar A, Godfrey W, Gottschalk MB, Boden SD. Red Flags for Low Back Pain Are Not Always Really Red: A Prospective Evaluation of the Clinical Utility of Commonly Used Screening Questions for Low Back Pain. J Bone Joint Surg Am. 2018;100(5):368-374.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/29509613/"
+    },
+    {
+      "Title": "Ward M, Maity A, Brown EDL, et al. Analysis of ChatGPT in the Triage of Common Spinal Complaints. World Neurosurg. 2024;192:e273-e280.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/39326666/"
+    },
+    {
+      "Title": "Chiarotto A, Koes BW. Nonspecific low back pain. N Engl J Med. 2022;386(18):1732-1740.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/35507483/"
+    },
+    {
+      "Title": "Cherkin DC, Deyo RA, Wheeler K, Ciol MA. Physician Variation in Diagnostic Testing for Low Back Pain. Who You See Is What You Get. Arthritis Rheum. 1994;37(1):15-22.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/8129759/"
+    },
+    {
+      "Title": "Chou L, Ranger TA, Peiris W, et al. Patients’ perceived needs for medical services for non-specific low back pain: A systematic scoping review. PLoS One. 2018;13(11):e0204885.",
+      "Url": "https://pubmed.ncbi.nlm.nih.gov/30408039/"
+    }
+  ],
+  "Acknowledgements": "Motion graphics by Avo Media",
+  "Topics": [
+    {
+      "Title": "back pain",
+      "Url": "https://nutritionfacts.org/topics/back-pain/"
+    },
+    {
+      "Title": "cancer",
+      "Url": "https://nutritionfacts.org/topics/cancer/"
+    },
+    {
+      "Title": "How Not to Hurt",
+      "Url": "https://nutritionfacts.org/topics/how-not-to-hurt/"
+    },
+    {
+      "Title": "pain",
+      "Url": "https://nutritionfacts.org/topics/pain/"
+    }
+  ],
+  "DoctorsNote": {
+    "Html": "<p><span style=\"font-weight: 400\">This is the fourth video in an extended series on back pain. If you missed the earlier ones, see:</span></p>\n<ul>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/back-pain-treatments-that-dont-work-or-even-hurt-you/\"><span style=\"font-weight: 400\">Back Pain Treatments That Don’t Work—or Even Hurt You</span></a></li>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/how-not-to-treat-herniated-disc-back-pain/\"><span style=\"font-weight: 400\">How Not to Treat Herniated Disc Back Pain</span></a></li>\n<li style=\"font-weight: 400\"><a href=\"https://nutritionfacts.org/video/unnecessary-imaging-ct-scans-and-mri-for-back-pain-may-lead-to-unnecessary-surgery/\"><span style=\"font-weight: 400\">Unnecessary Imaging (CT Scans and MRI) for Back Pain May Lead to Unnecessary Surgery</span></a></li>\n</ul>\n<p><span style=\"font-weight: 400\">Stay tuned for videos on preventing back pain in the first place.</span></p>\n<p><span style=\"font-weight: 400\">Check out my book </span><i><span style=\"font-weight: 400\">How Not to Hurt</span></i><span style=\"font-weight: 400\"> (</span><a href=\"https://nutritionfacts.org/book/how-not-to-hurt/\"><span style=\"font-weight: 400\">https://nutritionfacts.org/book/how-not-to-hurt/</span></a><span style=\"font-weight: 400\">). It came out just this month! (All proceeds received from the book are donated directly to charity.)</span></p>"
+  }
+}
